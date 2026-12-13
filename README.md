@@ -1,34 +1,74 @@
-# 👋 Hello, I'm Kenz!
+## Kenza Driss
 
-🎓 **Education**  
-I am a 3rd-year Bachelor’s student in Communication Systems at [EPFL](https://www.epfl.ch/). My studies focus on core areas like signal processing, networking, data science, and systems engineering. I enjoy solving complex problems and bridging the gap between technology and real-world applications.
+MSc Financial Technology, Imperial College London. BSc (Hons) Computer Science &
+Communication Systems, EPFL.
 
-💡 **Interests**  
-- **Financial Engineering**: Exploring quantitative finance, algorithmic trading, portfolio optimization, and risk modeling.
-- **Financial Technologies**: Building tools and systems that leverage technology to improve financial services, such as blockchain and payment systems.
-- **Data-Driven Decision Making**: Passionate about using data analysis and machine learning to make smarter financial and engineering solutions.
+I build systematic strategies and the research infrastructure under them: alternative-data
+signals, factor and regime models, backtests that survive their own robustness tests. Most of
+what I do ends in a number I am willing to defend, including when the number says the idea
+does not work.
 
-💻 **Skills**  
-- **Programming**: Python, MATLAB, Pascal, C, C++, Scala, Java (proficient in writing algorithms, data analysis, and simulations).
-- **Data Analysis**: Experienced with tools like Pandas, NumPy, and Matplotlib for analyzing financial and communication system data.
-- **Signal Processing**: Understanding of spectral analysis, autocorrelation, and convolution.
-- **System Design**: Hands-on experience in designing and simulating communication networks and digital systems.
+---
 
-🔧 **Currently Learning**  
-- Implementing **Monte Carlo simulations** for financial models.  
-- Advanced algorithms for **machine learning in finance**.  
-- Blockchain and distributed ledger technologies for **secure financial applications**.
+### Selected work
 
-🌱 **Current Projects**  
-- **Stock Market Simulator**: Building a tool to simulate and analyze stock prices using Geometric Brownian Motion.  
-- **Options Pricing Calculator**: Implementing the Black-Scholes model for European options in Python.  
-- **Crypto Price Tracker**: Creating a web app to fetch and visualize cryptocurrency data.
+**[Gold Decoupling Factor](https://github.com/Kenz2047/gold-decoupling-factor)** · Imperial applied project · Python
+Why gold stopped tracking US real yields after February 2022. Fifteen alternative-data signals
+(central-bank purchases, ETF flows, geopolitical risk, physical trade flows), 24 analysis stages,
+two pre-registered hypotheses.
+Measured a **+21.7% annualised decoupling** against a frozen pre-break macro model (t=3.92,
+p<0.0001) and traced it to a collapse in **recycling supply elasticity, 1.296 → 0.446**
+(t=−3.06, p=0.0022) — responsiveness, not volume, with mine, jewellery and technology supply
+as controls showing no break. The elasticity explains 15.7% of the structural residual.
+Six of nine hypotheses were rejected, both pre-registered ones refuted. The repo says so.
 
-📈 **Future Aspirations**  
-- Combine my technical foundation in communication systems with my passion for financial technologies to innovate in areas like fintech, algorithmic trading, and risk analytics.
+**[Euro-area HICP](https://github.com/Kenz2047/euro-area-hicp)** · Python, Streamlit
+End-to-end Eurostat pipeline: three-month headline inflation forecast, component- and
+country-level shock simulator that re-runs the official chain-linked aggregation in the
+browser, and a dashboard that opens with nothing to install. Intervals come from realised
+errors across 174 out-of-sample origins, not from the model's own standard errors.
 
-📫 **Connect with Me**  
-- [Email](mailto:Kenzadr2002@gmail.com)
+**[Optibook dual-listing arbitrage](https://github.com/Kenz2047/optibook-dual-listing-arbitrage)** · Optiver Optibook Academy · Python
+Market-making bot on dual-listed equities: quotes both legs, lifts IOC when the cross-book
+edge clears the spread, and keeps inventory inside position limits under exchange constraints.
 
-📂 **Pinned Projects**  
-Take a look at some of my work in communication systems and financial technologies! 
+**[Dog breed classification & localisation](https://github.com/Kenz2047/ml-dog-recognition)** · EPFL CS-233 · Python
+Linear/logistic regression and k-NN from scratch, then CNN and transformer models in PyTorch,
+on Stanford Dogs. Joint classification and centre-point regression.
+
+---
+
+### Work that isn't public
+
+Some of the things I am most pleased with belong to other people's data or other people's teams.
+
+- **QRT Trading Competition — 3rd place.** Daily beta-neutral STOXX 600 long-short across 400+
+  EMEA equities, in a team of three: factor residual modelling, retail-shock neutralisation,
+  Kalman filtering, portfolio optimisation. 2.57 realised Sharpe, $195k max drawdown.
+- **Alken Asset Management ML Challenge.** Meta-labeling with tree-based models and purged
+  cross-validation on Alken's own portfolio data, filtering unprofitable trades out of a primary
+  directional model in crypto.
+- **Imperial Student Investment Fund**, Quantitative Strategies Analyst. Alpha signal design and
+  validation, robustness across regimes, Sharpe/drawdown/turnover attribution.
+- **Scene4M** — BSc thesis, EPFL. Extended a multimodal transformer (nano4M) with video and
+  audio tokenizers to generate scene descriptions for assistive navigation.
+- **Microsoft × LSEG Hackathon.** AI investment adviser for UK charities, screening 332 UK
+  companies against a client's own ethical constraints. I owned the finance: a Markowitz
+  optimiser allocating £100k across 97 FTSE 100 names and cash into three portfolios at 3%, 8%
+  and 15% target volatility.
+
+Happy to talk through any of it.
+
+---
+
+### Tools
+
+**Languages** Python · C++ · R · Java · C · SQL · MATLAB · Scala
+**Quant** factor modelling · derivatives pricing · Monte Carlo · backtesting · purged CV ·
+HAC inference · Markov-switching models · SHAP attribution
+**Stack** NumPy/pandas/statsmodels · scikit-learn · PyTorch · Streamlit · Bloomberg Terminal ·
+WRDS · LSEG Data Library · Eurostat & FRED APIs · Git
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/kenzadriss/)
